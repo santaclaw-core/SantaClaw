@@ -3,5 +3,10 @@
   "version": "0.1.0",
   "description": "AI agent session monitoring SDK — drift detection for Anthropic & OpenAI",
   "main": "dist/index.js",
-  "module": "dist/index.mjs"
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      
 }
