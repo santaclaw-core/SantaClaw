@@ -2,5 +2,8 @@
   "name": "santaclaw-sdk",
   "version": "0.0.1",
   "description": "SDK for AI agent monitoring",
-  "main": "dist/index.js"
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  }
 }
