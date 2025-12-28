@@ -4,6 +4,7 @@
   "description": "SDK for AI agent monitoring",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc"
   },
