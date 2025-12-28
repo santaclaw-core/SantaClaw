@@ -3,7 +3,9 @@
   "version": "0.0.1",
   "description": "SDK for AI agent monitoring",
   "main": "dist/index.js",
+  "module": "dist/index.mjs",
   "scripts": {
     "build": "tsc"
-  }
+  },
+  "license": "MIT"
 }
