@@ -1,2 +1,3 @@
 // SantaClaw SDK entry point
-export {};
+
+export const VERSION = '0.0.1';
