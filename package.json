@@ -18,5 +18,9 @@
     "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
     "test": "jest --config jest.config.js",
     "test:coverage": "jest --config jest.config.js --coverage",
-    "validate": "ts-node scripts/validate-exports.ts
+    "validate": "ts-node scripts/validate-exports.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/sdk": ">=0.20.0",
 }
