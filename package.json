@@ -1,7 +1,7 @@
 {
   "name": "@santaclaw/sdk",
   "version": "0.0.1",
-  "description": "SDK for AI agent monitoring",
+  "description": "AI agent session monitoring SDK — drift detection for Anthropic & OpenAI",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
