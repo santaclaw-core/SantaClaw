@@ -4,4 +4,7 @@
  */
 export interface SantaClawConfig {
   /** Project identifier registered in the SantaClaw dashboard */
-  pro
+  project: string;
+
+  /** Ingest endpoint URL for the SantaClaw server */
+  endpoint:
