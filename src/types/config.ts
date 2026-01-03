@@ -1,3 +1,7 @@
+/**
+ * Primary configuration for the SantaClaw monitoring client.
+ * All monitoring behavior is controlled through these options.
+ */
 export interface SantaClawConfig {
-  project: string;
-}
+  /** Project identifier registered in the SantaClaw dashboard */
+  pro
