@@ -3,4 +3,6 @@ export interface SantaClawConfig {
   project: string;
   /** Ingest endpoint URL */
   endpoint: string;
+  /** Session ID */
+  sessionId?: string;
 }
