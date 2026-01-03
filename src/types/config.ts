@@ -7,4 +7,7 @@ export interface SantaClawConfig {
   project: string;
 
   /** Ingest endpoint URL for the SantaClaw server */
-  endpoint:
+  endpoint: string;
+
+  /** API key issued from Dashboard > Settings (sc_ prefixed) */
+  api
