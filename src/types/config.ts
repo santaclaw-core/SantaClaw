@@ -15,4 +15,7 @@ export interface SantaClawConfig {
   /** Session identifier — auto-generated with ses_ prefix if omitted */
   sessionId?: string;
 
-  /** Number of turns to buffer before flushing to
+  /** Number of turns to buffer before flushing to server (default: 1) */
+  batchSize?: number;
+
+  /** Interval in milliseconds be
