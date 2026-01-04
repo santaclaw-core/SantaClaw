@@ -12,4 +12,7 @@ export interface SantaClawConfig {
   /** API key issued from Dashboard > Settings (sc_ prefixed) */
   apiKey: string;
 
-  /** Session identifier — auto-generated with ses_ prefix if omit
+  /** Session identifier — auto-generated with ses_ prefix if omitted */
+  sessionId?: string;
+
+  /** Number of turns to buffer before flushing to
