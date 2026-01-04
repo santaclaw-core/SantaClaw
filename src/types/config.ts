@@ -10,4 +10,6 @@ export interface SantaClawConfig {
   endpoint: string;
 
   /** API key issued from Dashboard > Settings (sc_ prefixed) */
-  api
+  apiKey: string;
+
+  /** Session identifier — auto-generated with ses_ prefix if omit
