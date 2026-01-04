@@ -9,4 +9,6 @@ export interface SantaClawConfig {
   sessionId?: string;
   /** Max turns to batch before flushing */
   batchSize?: number;
+  /** Flush interval in ms (default 5000) */
+  flushInterval?: number;
 }
