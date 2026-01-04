@@ -3,8 +3,10 @@ export interface SantaClawConfig {
   project: string;
   /** Ingest endpoint URL */
   endpoint: string;
-  /** API key (sc_...) */
+  /** API key (sc_...) from dashboard settings */
   apiKey: string;
-  /** Session ID */
+  /** Session ID — auto-generated if not provided */
   sessionId?: string;
+  /** Max turns to batch before flushing */
+  batchSize?: number;
 }
