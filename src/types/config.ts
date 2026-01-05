@@ -21,4 +21,5 @@ export interface SantaClawConfig {
   /** Interval in milliseconds between automatic flushes (default: 5000) */
   flushInterval?: number;
 
-  /** Invo
+  /** Invoked when the server detects context drift in the session */
+  onDrift?: (event: 
