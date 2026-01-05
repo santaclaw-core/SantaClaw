@@ -13,4 +13,6 @@ export interface SantaClawConfig {
   flushInterval?: number;
   /** Callback on transport errors (silent by default) */
   onError?: (error: Error) => void;
+  /** Enable/disable monitoring (default true) */
+  enabled?: boolean;
 }
