@@ -1,5 +1,5 @@
 export interface SantaClawConfig {
-  /** Project name */
+  /** Project name (matches project in dashboard) */
   project: string;
   /** Ingest endpoint URL */
   endpoint: string;
@@ -11,4 +11,6 @@ export interface SantaClawConfig {
   batchSize?: number;
   /** Flush interval in ms (default 5000) */
   flushInterval?: number;
+  /** Callback on transport errors (silent by default) */
+  onError?: (error: Error) => void;
 }
