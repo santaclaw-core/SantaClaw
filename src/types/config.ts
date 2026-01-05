@@ -18,4 +18,7 @@ export interface SantaClawConfig {
   /** Number of turns to buffer before flushing to server (default: 1) */
   batchSize?: number;
 
-  /** Interval in milliseconds be
+  /** Interval in milliseconds between automatic flushes (default: 5000) */
+  flushInterval?: number;
+
+  /** Invo
