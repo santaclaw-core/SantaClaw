@@ -22,4 +22,6 @@ export interface SantaClawConfig {
   flushInterval?: number;
 
   /** Invoked when the server detects context drift in the session */
-  onDrift?: (event: 
+  onDrift?: (event: import("./events").DriftEvent) => void;
+
+  /** Invoked on transport-level errors
