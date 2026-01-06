@@ -24,5 +24,7 @@ export interface TurnPayload {
   turn: {
     turnNumber: number;
     role: string;
+    content?: string;
+    tokenCount?: number;
   };
 }
