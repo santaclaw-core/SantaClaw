@@ -15,4 +15,6 @@ export interface SantaClawConfig {
   onError?: (error: Error) => void;
   /** Enable/disable monitoring (default true) */
   enabled?: boolean;
+  /** Extra metadata to attach to every turn */
+  metadata?: Record<string, unknown>;
 }
