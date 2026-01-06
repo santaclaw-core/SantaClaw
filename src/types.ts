@@ -18,3 +18,11 @@ export interface SantaClawConfig {
   /** Extra metadata to attach to every turn */
   metadata?: Record<string, unknown>;
 }
+
+export interface TurnPayload {
+  sessionId: string;
+  turn: {
+    turnNumber: number;
+    role: string;
+  };
+}
