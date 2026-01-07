@@ -26,5 +26,6 @@ export interface TurnPayload {
     role: string;
     content?: string;
     tokenCount?: number;
+    systemPrompt?: string;
   };
 }
