@@ -29,3 +29,9 @@ export interface TurnPayload {
     systemPrompt?: string;
   };
 }
+
+export interface DriftEvent {
+  severity: string;
+  driftType: string;
+  score: number;
+}
