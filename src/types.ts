@@ -31,7 +31,8 @@ export interface TurnPayload {
 }
 
 export interface DriftEvent {
-  severity: string;
+  id?: string;
+  severity: "critical" | "high" | "medium" | "low";
   driftType: string;
   score: number;
 }
