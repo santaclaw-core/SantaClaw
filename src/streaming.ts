@@ -1,5 +1,5 @@
-// Streaming support - iteration 0
-// research: investigate Anthropic streaming API shape
+// Streaming support - iteration 1
+// research: investigate OpenAI streaming API shape
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 1,
+      tokenCount: this.chunks.length * 2,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
