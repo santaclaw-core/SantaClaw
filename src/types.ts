@@ -34,5 +34,6 @@ export interface DriftEvent {
   id?: string;
   severity: "critical" | "high" | "medium" | "low";
   driftType: string;
+  description: string;
   score: number;
 }
