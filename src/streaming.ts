@@ -1,5 +1,5 @@
-// Streaming support - iteration 2
-// add StreamHandler type for chunked responses
+// Streaming support - iteration 3
+// implement basic stream interception for Anthropic
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 3,
+      tokenCount: this.chunks.length * 4,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
