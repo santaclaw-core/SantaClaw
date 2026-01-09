@@ -11,6 +11,8 @@ export interface SantaClawConfig {
   batchSize?: number;
   /** Flush interval in ms (default 5000) */
   flushInterval?: number;
+  /** Callback when drift is detected */
+  onDrift?: (event: DriftEvent) => void;
   /** Callback on transport errors (silent by default) */
   onError?: (error: Error) => void;
   /** Enable/disable monitoring (default true) */
