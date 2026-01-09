@@ -30,6 +30,18 @@ export interface TurnPayload {
   };
 }
 
+export interface IngestResponse {
+  success: boolean;
+  sessionId: string;
+  turnNumber: number;
+  metrics: {
+    coherenceScore: number;
+    entropyScore: number;
+    instructionEcho: number;
+  };
+  drift: DriftEvent | null;
+}
+
 export interface DriftEvent {
   id?: string;
   severity: "critical" | "high" | "medium" | "low";
