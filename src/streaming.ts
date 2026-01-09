@@ -1,5 +1,5 @@
-// Streaming support - iteration 4
-// handle async iterator pattern for streams
+// Streaming support - iteration 5
+// extract partial content from stream chunks
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 5,
+      tokenCount: this.chunks.length * 6,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
