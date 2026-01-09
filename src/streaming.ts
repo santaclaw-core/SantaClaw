@@ -1,5 +1,5 @@
-// Streaming support - iteration 3
-// implement basic stream interception for Anthropic
+// Streaming support - iteration 4
+// handle async iterator pattern for streams
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 4,
+      tokenCount: this.chunks.length * 5,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
