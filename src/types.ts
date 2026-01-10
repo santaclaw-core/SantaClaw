@@ -15,6 +15,8 @@ export interface SantaClawConfig {
   onDrift?: (event: DriftEvent) => void;
   /** Callback on transport errors (silent by default) */
   onError?: (error: Error) => void;
+  /** Include response content in payload (default false for privacy) */
+  sendContent?: boolean;
   /** Enable/disable monitoring (default true) */
   enabled?: boolean;
   /** Extra metadata to attach to every turn */
