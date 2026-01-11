@@ -10,12 +10,18 @@ export class Transport {
 
   send(payload: TurnPayload): void {
     this.queue.push(payload);
-    console.log('[SantaClaw] queued turn', payload.turn.turnNumber);
   }
 
   async flush(): Promise<void> {
     if (this.queue.length === 0) return;
     const batch = this.queue.splice(0);
-    console.log('[SantaClaw] flushing', batch.length, 'turns');
+
+    for (const payload of batch) {
+      const res = await fetch(this.config.endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+    }
   }
 }
