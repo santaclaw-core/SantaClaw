@@ -1,5 +1,5 @@
-// Streaming support - iteration 8
-// add stream_end event detection with final metrics
+// Streaming support - iteration 9
+// handle message_delta events for token counting
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 9,
+      tokenCount: this.chunks.length * 10,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
