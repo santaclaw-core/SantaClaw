@@ -1,5 +1,5 @@
-// Streaming support - iteration 10
-// implement OpenAI stream interception
+// Streaming support - iteration 11
+// handle SSE format for OpenAI streams
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 11,
+      tokenCount: this.chunks.length * 12,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
