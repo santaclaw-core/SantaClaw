@@ -1,5 +1,5 @@
-// Streaming support - iteration 9
-// handle message_delta events for token counting
+// Streaming support - iteration 10
+// implement OpenAI stream interception
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 10,
+      tokenCount: this.chunks.length * 11,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
