@@ -17,11 +17,15 @@ export class Transport {
     const batch = this.queue.splice(0);
 
     for (const payload of batch) {
-      const res = await fetch(this.config.endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-      });
+      try {
+        const res = await fetch(this.config.endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+      } catch (err) {
+        // silent by default
+      }
     }
   }
 }
