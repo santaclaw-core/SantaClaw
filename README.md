@@ -2,6 +2,12 @@
 
 AI agent session monitoring SDK — detect context drift in real-time.
 
+Monitors Anthropic and OpenAI agent sessions for:
+- Coherence degradation
+- Instruction echo loss
+- Entropy spikes (hallucination)
+- Topic drift
+
 ## Installation
 
 ```bash
@@ -17,6 +23,7 @@ import Anthropic from '@anthropic-ai/sdk';
 const client = SantaClaw.wrap(new Anthropic(), {
   project: 'my-agent',
   endpoint: 'https://your-app.com/api/ingest',
+  apiKey: 'sc_...',
 });
 ```
 
