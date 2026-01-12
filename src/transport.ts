@@ -20,11 +20,16 @@ export class Transport {
       try {
         const res = await fetch(this.config.endpoint, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: {
+            'Content-Type': 'application/json',
+            'X-API-Key': this.config.apiKey,
+          },
           body: JSON.stringify(payload),
         });
       } catch (err) {
-        // silent by default
+        if (this.config.onError) {
+          this.config.onError(err instanceof Error ? err : new Error(String(err)));
+        }
       }
     }
   }
