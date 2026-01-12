@@ -1,5 +1,5 @@
-// Streaming support - iteration 12
-// accumulate choices from stream chunks
+// Streaming support - iteration 13
+// extract finish_reason from final chunk
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 13,
+      tokenCount: this.chunks.length * 14,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
