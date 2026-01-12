@@ -3,13 +3,18 @@ import type { SantaClawConfig, TurnPayload } from './types';
 export class Transport {
   private config: SantaClawConfig;
   private queue: TurnPayload[] = [];
+  private batchSize: number;
 
   constructor(config: SantaClawConfig) {
     this.config = config;
+    this.batchSize = config.batchSize ?? 1;
   }
 
   send(payload: TurnPayload): void {
     this.queue.push(payload);
+    if (this.queue.length >= this.batchSize) {
+      this.flush();
+    }
   }
 
   async flush(): Promise<void> {
