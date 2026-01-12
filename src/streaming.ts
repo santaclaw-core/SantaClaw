@@ -1,5 +1,5 @@
-// Streaming support - iteration 11
-// handle SSE format for OpenAI streams
+// Streaming support - iteration 12
+// accumulate choices from stream chunks
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 12,
+      tokenCount: this.chunks.length * 13,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
