@@ -1,5 +1,5 @@
-// Streaming support - iteration 14
-// add stream timeout handling
+// Streaming support - iteration 15
+// refactor: unify stream handling for both providers
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 15,
+      tokenCount: this.chunks.length * 16,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
