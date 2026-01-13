@@ -1,5 +1,5 @@
-// Streaming support - iteration 15
-// refactor: unify stream handling for both providers
+// Streaming support - iteration 16
+// test: stream interception with mock async iterator
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 16,
+      tokenCount: this.chunks.length * 17,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
