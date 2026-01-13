@@ -4,10 +4,16 @@ export class Transport {
   private config: SantaClawConfig;
   private queue: TurnPayload[] = [];
   private batchSize: number;
+  private timer: ReturnType<typeof setInterval> | null = null;
 
   constructor(config: SantaClawConfig) {
     this.config = config;
     this.batchSize = config.batchSize ?? 1;
+
+    const interval = config.flushInterval ?? 5000;
+    if (interval > 0) {
+      this.timer = setInterval(() => this.flush(), interval);
+    }
   }
 
   send(payload: TurnPayload): void {
