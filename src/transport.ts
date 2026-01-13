@@ -44,4 +44,12 @@ export class Transport {
       }
     }
   }
+
+  destroy(): void {
+    if (this.timer) {
+      clearInterval(this.timer);
+      this.timer = null;
+    }
+    this.flush();
+  }
 }
