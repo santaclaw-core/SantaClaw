@@ -1,4 +1,4 @@
-import type { SantaClawConfig, TurnPayload } from './types';
+import type { SantaClawConfig, TurnPayload, IngestResponse } from './types';
 
 export class Transport {
   private config: SantaClawConfig;
@@ -9,7 +9,6 @@ export class Transport {
   constructor(config: SantaClawConfig) {
     this.config = config;
     this.batchSize = config.batchSize ?? 1;
-
     const interval = config.flushInterval ?? 5000;
     if (interval > 0) {
       this.timer = setInterval(() => this.flush(), interval);
@@ -26,7 +25,6 @@ export class Transport {
   async flush(): Promise<void> {
     if (this.queue.length === 0) return;
     const batch = this.queue.splice(0);
-
     for (const payload of batch) {
       try {
         const res = await fetch(this.config.endpoint, {
@@ -37,6 +35,10 @@ export class Transport {
           },
           body: JSON.stringify(payload),
         });
+        if (res.ok) {
+          const data: IngestResponse = await res.json();
+          // TODO: handle drift events
+        }
       } catch (err) {
         if (this.config.onError) {
           this.config.onError(err instanceof Error ? err : new Error(String(err)));
