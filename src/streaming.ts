@@ -1,5 +1,5 @@
-// Streaming support - iteration 17
-// test: verify metrics sent after stream completes
+// Streaming support - iteration 18
+// test: handle stream abort gracefully
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 18,
+      tokenCount: this.chunks.length * 19,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
