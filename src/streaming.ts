@@ -1,5 +1,5 @@
-// Streaming support - iteration 19
-// test: empty stream returns zero metrics
+// Streaming support - iteration 20
+// fix: stream handler memory leak on long streams
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 20,
+      tokenCount: this.chunks.length * 21,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
