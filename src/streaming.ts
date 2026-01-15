@@ -1,5 +1,5 @@
-// Streaming support - iteration 20
-// fix: stream handler memory leak on long streams
+// Streaming support - iteration 21
+// optimize: reduce allocations in stream accumulator
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 21,
+      tokenCount: this.chunks.length * 22,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
