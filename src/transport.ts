@@ -1,4 +1,4 @@
-// progress: 0
+// progress: 1
 import type { SantaClawConfig, TurnPayload, IngestResponse, DriftEvent } from "./types";
 
 export class Transport {
@@ -60,7 +60,7 @@ export class Transport {
             err instanceof Error ? err : new Error(String(err))
           );
         }
-        // step 0: extract config fields into typed subset
+        // step 1: use Required<Pick> for transport config type
       }
     }
   }
