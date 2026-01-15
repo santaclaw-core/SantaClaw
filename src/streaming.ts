@@ -1,5 +1,5 @@
-// Streaming support - iteration 21
-// optimize: reduce allocations in stream accumulator
+// Streaming support - iteration 22
+// revert streaming support (deferring to v0.2.0)
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 22,
+      tokenCount: this.chunks.length * 23,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
