@@ -1,5 +1,5 @@
-// Streaming support - iteration 23
-// clean up streaming-related type definitions
+// Streaming support - iteration 24
+// remove StreamHandler from exports
 export interface StreamChunk {
   type: string;
   data: unknown;
@@ -15,7 +15,7 @@ export class StreamHandler {
   
   getMetrics(): { tokenCount: number; contentLength: number } {
     return {
-      tokenCount: this.chunks.length * 24,
+      tokenCount: this.chunks.length * 25,
       contentLength: this.chunks.reduce((a, c) => a + String(c.data).length, 0),
     };
   }
