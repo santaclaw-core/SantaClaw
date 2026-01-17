@@ -1,4 +1,3 @@
-// progress: 2
 import type { SantaClawConfig, TurnPayload, IngestResponse, DriftEvent } from "./types";
 
 export class Transport {
@@ -60,7 +59,7 @@ export class Transport {
             err instanceof Error ? err : new Error(String(err))
           );
         }
-        // step 2: refactor constructor to destructure config
+        // Silent by default — never throw
       }
     }
   }
