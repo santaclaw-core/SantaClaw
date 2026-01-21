@@ -7,9 +7,19 @@ export function wrapAnthropic<T extends Record<string, unknown>>(
   transport: Transport,
   sessionId: string
 ): T {
+  let turnCounter = 0;
   const messages = client.messages as Record<string, unknown>;
   if (!messages || typeof messages.create !== 'function') {
     return client;
   }
+
+  const originalCreate = messages.create.bind(messages);
+
+  messages.create = async function (...args: unknown[]) {
+    const result = await (originalCreate as Function)(...args);
+    turnCounter++;
+    return result;
+  };
+
   return client;
 }
