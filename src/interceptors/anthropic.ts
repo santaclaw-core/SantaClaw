@@ -1,4 +1,4 @@
-import type { SantaClawConfig } from '../types';
+import type { SantaClawConfig, TurnPayload } from '../types';
 import type { Transport } from '../transport';
 
 export function wrapAnthropic<T extends Record<string, unknown>>(
@@ -18,6 +18,16 @@ export function wrapAnthropic<T extends Record<string, unknown>>(
   messages.create = async function (...args: unknown[]) {
     const result = await (originalCreate as Function)(...args);
     turnCounter++;
+
+    const payload: TurnPayload = {
+      sessionId,
+      turn: {
+        turnNumber: turnCounter,
+        role: 'assistant',
+      },
+    };
+
+    transport.send(payload);
     return result;
   };
 
