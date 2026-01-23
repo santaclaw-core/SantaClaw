@@ -13,6 +13,13 @@ function extractAnthropicContent(result: unknown): string {
     .join('');
 }
 
+function extractAnthropicTokens(result: unknown): number {
+  const res = result as Record<string, unknown>;
+  const usage = res?.usage as Record<string, unknown> | undefined;
+  if (!usage) return 0;
+  return ((usage.output_tokens as number) ?? 0) + ((usage.input_tokens as number) ?? 0);
+}
+
 export function wrapAnthropic<T extends Record<string, unknown>>(
   client: T,
   config: SantaClawConfig,
@@ -32,6 +39,7 @@ export function wrapAnthropic<T extends Record<string, unknown>>(
     turnCounter++;
 
     const responseContent = extractAnthropicContent(result);
+    const tokenCount = extractAnthropicTokens(result);
 
     const payload: TurnPayload = {
       sessionId,
@@ -39,6 +47,7 @@ export function wrapAnthropic<T extends Record<string, unknown>>(
         turnNumber: turnCounter,
         role: 'assistant',
         content: config.sendContent ? responseContent : undefined,
+        tokenCount,
       },
     };
 
