@@ -1,6 +1,15 @@
 import type { SantaClawConfig, TurnPayload } from '../types';
 import type { Transport } from '../transport';
 
+function extractSystemPrompt(params: Record<string, unknown>): string | undefined {
+  const sys = params.system;
+  if (typeof sys === 'string') return sys;
+  if (Array.isArray(sys)) {
+    return sys.map((b: Record<string, unknown>) => typeof b.text === 'string' ? b.text : '').join('\n');
+  }
+  return undefined;
+}
+
 function extractAnthropicContent(result: unknown): string {
   const res = result as Record<string, unknown>;
   const content = res?.content;
@@ -38,6 +47,8 @@ export function wrapAnthropic<T extends Record<string, unknown>>(
     const result = await (originalCreate as Function)(...args);
     turnCounter++;
 
+    const params = (args[0] ?? {}) as Record<string, unknown>;
+    const systemPrompt = extractSystemPrompt(params);
     const responseContent = extractAnthropicContent(result);
     const tokenCount = extractAnthropicTokens(result);
 
@@ -48,6 +59,7 @@ export function wrapAnthropic<T extends Record<string, unknown>>(
         role: 'assistant',
         content: config.sendContent ? responseContent : undefined,
         tokenCount,
+        systemPrompt: config.sendContent ? systemPrompt : undefined,
       },
     };
 
