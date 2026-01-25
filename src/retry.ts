@@ -1,5 +1,5 @@
-// Retry logic - iteration 1
-// implement exponential backoff calculation
+// Retry logic - iteration 2
+// add maxRetries option (default: 3)
 
 export interface RetryConfig {
   maxRetries: number;
@@ -10,7 +10,7 @@ export interface RetryConfig {
 export function calculateBackoff(attempt: number, config: RetryConfig): number {
   const delay = config.baseDelay * Math.pow(2, attempt);
   if (config.jitter) {
-    return delay + Math.random() * delay * 0.1;
+    return delay + Math.random() * delay * 0.2;
   }
   return delay;
 }
