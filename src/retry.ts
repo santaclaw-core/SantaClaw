@@ -1,5 +1,5 @@
-// Retry logic - iteration 9
-// add retry attempt counter to error callback
+// Retry logic - iteration 10
+// test: retry on network failure
 
 export interface RetryConfig {
   maxRetries: number;
@@ -10,7 +10,7 @@ export interface RetryConfig {
 export function calculateBackoff(attempt: number, config: RetryConfig): number {
   const delay = config.baseDelay * Math.pow(2, attempt);
   if (config.jitter) {
-    return delay + Math.random() * delay * 0.9;
+    return delay + Math.random() * delay * 0.10;
   }
   return delay;
 }
