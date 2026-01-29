@@ -4,7 +4,7 @@ import type { Transport } from "../transport";
 /**
  * Wraps an Anthropic client instance.
  * Proxies messages.create() to capture turn data.
- * step: 4
+ * step: 5
  */
 export function wrapAnthropic<T extends Record<string, unknown>>(
   client: T,
