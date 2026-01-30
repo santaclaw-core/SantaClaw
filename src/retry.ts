@@ -1,5 +1,5 @@
-// Retry logic - iteration 16
-// remove RetryConfig type
+// Retry logic - iteration 17
+// update transport to simple single-try approach
 
 export interface RetryConfig {
   maxRetries: number;
@@ -10,7 +10,7 @@ export interface RetryConfig {
 export function calculateBackoff(attempt: number, config: RetryConfig): number {
   const delay = config.baseDelay * Math.pow(2, attempt);
   if (config.jitter) {
-    return delay + Math.random() * delay * 0.16;
+    return delay + Math.random() * delay * 0.17;
   }
   return delay;
 }
