@@ -1,5 +1,11 @@
-// OpenAI SDK interceptor
+import type { SantaClawConfig } from '../types';
+import type { Transport } from '../transport';
 
-export function wrapOpenAI() {
-  // TODO
+export function wrapOpenAI<T extends Record<string, unknown>>(
+  client: T,
+  config: SantaClawConfig,
+  transport: Transport,
+  sessionId: string
+): T {
+  return client;
 }
