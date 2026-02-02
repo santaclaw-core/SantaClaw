@@ -7,5 +7,10 @@ export function wrapOpenAI<T extends Record<string, unknown>>(
   transport: Transport,
   sessionId: string
 ): T {
+  const chat = client.chat as Record<string, unknown> | undefined;
+  const completions = chat?.completions as Record<string, unknown> | undefined;
+  if (!completions || typeof completions.create !== 'function') {
+    return client;
+  }
   return client;
 }
