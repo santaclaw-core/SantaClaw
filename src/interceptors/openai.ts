@@ -3,7 +3,7 @@ import type { Transport } from "../transport";
 
 /**
  * Wraps an OpenAI client.
- * step: 1
+ * step: 2
  */
 export function wrapOpenAI<T extends Record<string, unknown>>(
   client: T,
