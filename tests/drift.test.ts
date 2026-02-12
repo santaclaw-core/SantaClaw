@@ -1,6 +1,6 @@
-// Test: test onDrift fires on low instruction echo
+// Test: verify drift event shape matches DriftEvent interface
 // TODO: implement with vitest
-describe('test onDrift fires on low instruction echo', () => {
+describe('verify drift event shape matches DriftEvent interface', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
