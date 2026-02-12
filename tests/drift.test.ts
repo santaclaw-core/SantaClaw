@@ -1,6 +1,6 @@
-// Test: verify drift event shape matches DriftEvent interface
+// Test: test silent mode when onDrift not provided
 // TODO: implement with vitest
-describe('verify drift event shape matches DriftEvent interface', () => {
+describe('test silent mode when onDrift not provided', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
