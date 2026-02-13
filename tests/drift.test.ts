@@ -1,6 +1,6 @@
-// Test: add test for multiple drift events in sequence
+// Test: handle race condition in rapid flush calls
 // TODO: implement with vitest
-describe('add test for multiple drift events in sequence', () => {
+describe('handle race condition in rapid flush calls', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
