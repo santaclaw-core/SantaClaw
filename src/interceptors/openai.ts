@@ -2,8 +2,8 @@ import type { SantaClawConfig, TurnPayload } from "../types";
 import type { Transport } from "../transport";
 
 /**
- * Wraps an OpenAI client.
- * step: 9
+ * Wraps an OpenAI client instance.
+ * Proxies `chat.completions.create()` to capture turn data after the API call.
  */
 export function wrapOpenAI<T extends Record<string, unknown>>(
   client: T,
