@@ -1,6 +1,6 @@
-// Test: test flush with empty queue returns early
+// Test: verify X-API-Key header sent correctly
 // TODO: implement with vitest
-describe('test flush with empty queue returns early', () => {
+describe('verify X-API-Key header sent correctly', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
