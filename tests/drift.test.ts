@@ -1,6 +1,6 @@
-// Test: test silent mode when onDrift not provided
+// Test: add test for critical severity threshold
 // TODO: implement with vitest
-describe('test silent mode when onDrift not provided', () => {
+describe('add test for critical severity threshold', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
