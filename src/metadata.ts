@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 0
-// add model name extraction from Anthropic params
+// Metadata enrichment - iteration 1
+// add model name extraction from OpenAI params
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 0,
+    _iter: 1,
   };
 }
