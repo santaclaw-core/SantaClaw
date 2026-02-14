@@ -1,6 +1,6 @@
-// Test: verify X-API-Key header sent correctly
+// Test: test batch size triggers auto-flush
 // TODO: implement with vitest
-describe('verify X-API-Key header sent correctly', () => {
+describe('test batch size triggers auto-flush', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
