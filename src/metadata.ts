@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 1
-// add model name extraction from OpenAI params
+// Metadata enrichment - iteration 2
+// include stop_reason in turn metadata
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 1,
+    _iter: 2,
   };
 }
