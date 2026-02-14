@@ -1,6 +1,6 @@
-// Test: test sendContent false omits content
+// Test: test sendContent true includes content
 // TODO: implement with vitest
-describe('test sendContent false omits content', () => {
+describe('test sendContent true includes content', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
