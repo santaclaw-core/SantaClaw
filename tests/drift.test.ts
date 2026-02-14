@@ -1,6 +1,6 @@
-// Test: test batch size triggers auto-flush
+// Test: add test for flushInterval timer
 // TODO: implement with vitest
-describe('test batch size triggers auto-flush', () => {
+describe('add test for flushInterval timer', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
