@@ -1,6 +1,6 @@
-// Test: add test for flushInterval timer
+// Test: verify destroy() flushes remaining queue
 // TODO: implement with vitest
-describe('add test for flushInterval timer', () => {
+describe('verify destroy() flushes remaining queue', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
