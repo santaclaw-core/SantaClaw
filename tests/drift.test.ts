@@ -1,6 +1,6 @@
-// Test: test sendContent true includes content
+// Test: add test for systemPrompt forwarding
 // TODO: implement with vitest
-describe('test sendContent true includes content', () => {
+describe('add test for systemPrompt forwarding', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
