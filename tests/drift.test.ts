@@ -1,6 +1,6 @@
-// Test: add test for systemPrompt forwarding
+// Test: verify tokenCount extraction from anthropic response
 // TODO: implement with vitest
-describe('add test for systemPrompt forwarding', () => {
+describe('verify tokenCount extraction from anthropic response', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
