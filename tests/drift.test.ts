@@ -1,6 +1,6 @@
-// Test: verify tokenCount extraction from openai response
+// Test: test enabled: false bypasses monitoring
 // TODO: implement with vitest
-describe('verify tokenCount extraction from openai response', () => {
+describe('test enabled: false bypasses monitoring', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
