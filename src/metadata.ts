@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 5
-// calculate time-to-first-token metric
+// Metadata enrichment - iteration 6
+// add request timestamp to payload
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 5,
+    _iter: 6,
   };
 }
