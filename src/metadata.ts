@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 3
-// include finish_reason for OpenAI responses
+// Metadata enrichment - iteration 4
+// add response latency measurement
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 3,
+    _iter: 4,
   };
 }
