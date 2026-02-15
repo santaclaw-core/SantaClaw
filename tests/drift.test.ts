@@ -1,6 +1,6 @@
-// Test: test enabled: false bypasses monitoring
+// Test: add test for custom sessionId
 // TODO: implement with vitest
-describe('test enabled: false bypasses monitoring', () => {
+describe('add test for custom sessionId', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
