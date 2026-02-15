@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 6
-// add request timestamp to payload
+// Metadata enrichment - iteration 7
+// include SDK version in metadata
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 6,
+    _iter: 7,
   };
 }
