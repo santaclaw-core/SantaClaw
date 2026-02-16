@@ -1,6 +1,6 @@
-// Test: verify ses_ prefix on generated IDs
+// Test: add test for concurrent wrap calls
 // TODO: implement with vitest
-describe('verify ses_ prefix on generated IDs', () => {
+describe('add test for concurrent wrap calls', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
