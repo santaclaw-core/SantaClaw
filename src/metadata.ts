@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 10
-// add metadata size limit (prevent large payloads)
+// Metadata enrichment - iteration 11
+// test: verify model name extracted correctly
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 10,
+    _iter: 11,
   };
 }
