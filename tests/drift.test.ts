@@ -1,6 +1,6 @@
-// Test: add test for custom sessionId
+// Test: test auto-generated session ID format
 // TODO: implement with vitest
-describe('add test for custom sessionId', () => {
+describe('test auto-generated session ID format', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
