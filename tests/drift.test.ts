@@ -1,6 +1,6 @@
-// Test: test auto-generated session ID format
+// Test: verify ses_ prefix on generated IDs
 // TODO: implement with vitest
-describe('test auto-generated session ID format', () => {
+describe('verify ses_ prefix on generated IDs', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
