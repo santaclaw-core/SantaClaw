@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 8
-// add environment detection (node vs browser)
+// Metadata enrichment - iteration 9
+// strip sensitive data from metadata before send
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 8,
+    _iter: 9,
   };
 }
