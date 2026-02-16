@@ -1,6 +1,6 @@
-// Test: test metadata option is preserved
+// Test: clean up test scaffolding
 // TODO: implement with vitest
-describe('test metadata option is preserved', () => {
+describe('clean up test scaffolding', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
