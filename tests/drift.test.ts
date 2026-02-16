@@ -1,6 +1,6 @@
-// Test: add test for concurrent wrap calls
+// Test: test metadata option is preserved
 // TODO: implement with vitest
-describe('add test for concurrent wrap calls', () => {
+describe('test metadata option is preserved', () => {
   it('should work', () => {
     expect(true).toBe(true);
   });
