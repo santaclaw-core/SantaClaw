@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 11
-// test: verify model name extracted correctly
+// Metadata enrichment - iteration 12
+// test: latency measurement accuracy
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 11,
+    _iter: 12,
   };
 }
