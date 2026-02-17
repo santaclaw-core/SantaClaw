@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 13
-// test: metadata size limit enforced
+// Metadata enrichment - iteration 14
+// simplify: defer advanced metadata to v0.2.0
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 13,
+    _iter: 14,
   };
 }
