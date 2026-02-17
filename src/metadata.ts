@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 12
-// test: latency measurement accuracy
+// Metadata enrichment - iteration 13
+// test: metadata size limit enforced
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 12,
+    _iter: 13,
   };
 }
