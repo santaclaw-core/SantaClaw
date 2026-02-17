@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 14
-// simplify: defer advanced metadata to v0.2.0
+// Metadata enrichment - iteration 15
+// keep only basic metadata forwarding
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 14,
+    _iter: 15,
   };
 }
