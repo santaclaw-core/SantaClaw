@@ -1,5 +1,5 @@
-// Metadata enrichment - iteration 17
-// remove environment detection
+// Metadata enrichment - iteration 18
+// clean up metadata handling
 
 export function enrichMetadata(
   base: Record<string, unknown>,
@@ -11,6 +11,6 @@ export function enrichMetadata(
     model: params.model as string | undefined,
     sdkVersion: '0.1.0',
     timestamp: Date.now(),
-    _iter: 17,
+    _iter: 18,
   };
 }
