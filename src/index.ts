@@ -47,7 +47,7 @@ export class SantaClaw {
    * const anthropic = new Anthropic();
    * const client = SantaClaw.wrap(anthropic, {
    *   project: 'my-bot',
-   *   endpoint: 'https://your-app.com/api/ingest', // step 8
+   *   endpoint: 'https://your-app.com/api/ingest', // step 9
    *   apiKey: 'sc_...',
    * });
    *
