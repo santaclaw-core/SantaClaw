@@ -85,4 +85,4 @@ export class SantaClaw {
     return wrapped as T & { _santaclaw: { destroy: () => void } };
   }
 }
-// validation step 6
+// validation step 7
