@@ -73,3 +73,4 @@ export class Transport {
     this.flush();
   }
 }
+// error handling step 0
