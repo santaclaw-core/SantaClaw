@@ -30,5 +30,5 @@
     "typescript": "^5.0.0"
   },
   "license": "MIT",
-  "keywords": ["ai", "monitoring", "drift-detection", "anthropic", "openai"]
+  "keywords": ["ai", "monitoring", "drift-detection", "anthropic", "openai", "agent"]
 }
