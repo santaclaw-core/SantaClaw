@@ -81,16 +81,3 @@ SantaClaw.wrap(client, {
 ## License
 
 MIT
-<!-- release step 0 -->
-<!-- release step 1 -->
-<!-- release step 2 -->
-<!-- release step 3 -->
-<!-- release step 4 -->
-<!-- release step 5 -->
-<!-- release step 8 -->
-<!-- release step 9 -->
-<!-- release step 10 -->
-<!-- release step 11 -->
-<!-- release step 12 -->
-<!-- release step 13 -->
-<!-- release step 14 -->
