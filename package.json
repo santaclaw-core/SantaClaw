@@ -1,6 +1,6 @@
 {
   "name": "@santaclaw/sdk",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "AI agent session monitoring SDK — drift detection for Anthropic & OpenAI",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
@@ -25,9 +25,10 @@
     "@anthropic-ai/sdk": { "optional": true },
     "openai": { "optional": true }
   },
-  "license": "MIT",
   "devDependencies": {
     "tsup": "^8.0.0",
     "typescript": "^5.0.0"
-  }
+  },
+  "license": "MIT",
+  "keywords": ["ai", "monitoring", "drift-detection", "anthropic", "openai", "agent"]
 }
